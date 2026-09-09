@@ -40,11 +40,10 @@ The goal was not to build a purely functional website, but to **recreate a feeli
 ## ✨ Features
 
 - Fullscreen GIF background with overlay
-- Optional ambient sound toggle
 - Animated side navigation
-- Upcoming events section
-- Auto-advancing image slideshow
-- Contact form via Formspree
+- Gallery grid with lazy-loaded images
+- Event-booking CTA and contact section
+- Contact form prepared for Formspree
 - Smooth scroll navigation
 - Fully responsive layout
 
@@ -106,6 +105,10 @@ Form submissions are handled by **Formspree** — no backend required. To connec
 ```html
 <form action="https://formspree.io/f/your-id" method="POST">
 ```
+
+## 🔎 SEO and accessibility audit
+
+See the [SEO, UX and technical audit](NOCTURE-SEO-AUDIT.md) for the issues identified, the fixes applied and the next improvements. The audit is based on the source code and is documented as portfolio evidence.
 
 ---
 
