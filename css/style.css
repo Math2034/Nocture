@@ -1098,3 +1098,8 @@ body {
 }
 .form-note { color: var(--text-secondary); }
 .form-note[hidden] { display: none; }
+
+/* Animated GIFs cannot be paused with CSS. */
+@media (prefers-reduced-motion: reduce) {
+  .bg-gif { display: none; }
+}
