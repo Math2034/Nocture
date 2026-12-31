@@ -122,3 +122,19 @@ This is a fictitious project built for portfolio purposes. All content including
   <img src="img/logo1.png" width="60px" alt="Nocture logo" /><br><br>
   <sub>Designed & developed by <a href="https://github.com/Math2034">Matheus</a> · 2026</sub>
 </div>
+
+
+
+## Contact form setup
+
+The contact form is disabled in the demo until a real Formspree endpoint is
+configured. Set `data-endpoint` on the `.contact-form` element in
+`index.html` to your own `https://formspree.io/f/yourFormId` endpoint.
+The script enables the form only for a valid-looking Formspree URL. Test a
+submission against your own endpoint before sharing the site. No messages are
+sent by the unconfigured demo.
+
+The side navigation supports keyboard use and Escape. When a navigation link
+is selected, focus moves to the destination section.
+
+Run the navigation and form configuration checks with `node tests/navigation.test.cjs` from the repository root. These checks use a simulated DOM.

@@ -1077,3 +1077,24 @@ body {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* Keep the closed navigation out of keyboard and pointer interaction. */
+.sidenav { visibility: hidden; pointer-events: none; }
+.sidenav.open { visibility: visible; pointer-events: auto; }
+.sidenav a:focus-visible, .closebtn:focus-visible, .menu-toggle:focus-visible,
+.contact-form :focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+.contact-fields {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.form-note { color: var(--text-secondary); }
+.form-note[hidden] { display: none; }

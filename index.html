@@ -32,15 +32,15 @@
     <!-- MAIN CONTENT -->
     <main>
     <!-- Side nav -->
-    <nav class="sidenav" id="sidenav">
-      <button class="closebtn" type="button" aria-label="Close menu" onclick="closeNav()">×</button>
-      <a href="#hero" onclick="closeNav()">HOME</a>
-      <a href="#gallery" onclick="closeNav()">GALLERY</a>
-      <a href="#about" onclick="closeNav()">ABOUT</a>
-      <a href="#contact" onclick="closeNav()">EVENT BOOKINGS</a>
-      <a href="#contact" onclick="closeNav()">CONTACT</a>
+    <nav class="sidenav" id="sidenav" aria-label="Main navigation" inert>
+      <button class="closebtn" type="button" aria-label="Close menu">×</button>
+      <a href="#hero">HOME</a>
+      <a href="#gallery">GALLERY</a>
+      <a href="#about">ABOUT</a>
+      <a href="#contact">EVENT BOOKINGS</a>
+      <a href="#contact">CONTACT</a>
     </nav>
-    <button class="menu-toggle" type="button" aria-controls="sidenav" aria-expanded="false" aria-label="Open menu" onclick="openNav()">☰</button>
+    <button class="menu-toggle" type="button" aria-controls="sidenav" aria-expanded="false" aria-label="Open menu">☰</button>
 
       <!-- HERO -->
       <section id="hero" class="hero-portal">
@@ -129,7 +129,8 @@
             <h2 class="contact-title">BOOK AN EVENT.<br>START A CONVERSATION.</h2>
             <p class="contact-sub">Bookings, partnerships, press.</p>
           </div>
-          <form class="contact-form" action="https://formspree.io/f/SEU-ID" method="POST">
+          <form class="contact-form" data-endpoint="">
+            <fieldset class="contact-fields" disabled>
             <div class="form-row">
               <label class="sr-only" for="name">Name</label>
               <input id="name" type="text" name="name" placeholder="NAME" autocomplete="name" required>
@@ -141,6 +142,8 @@
             <label class="sr-only" for="message">Your message</label>
             <textarea id="message" name="message" placeholder="YOUR MESSAGE" rows="5" required></textarea>
             <button type="submit" class="cta-button">SEND MESSAGE</button>
+            </fieldset>
+            <p class="form-note" role="status">Demo form. Configure a Formspree endpoint to enable submissions.</p>
           </form>
         </div>
       </section>
@@ -179,3 +182,4 @@
     <script src="js/script.js"></script>
   </body>
 </html>
+
